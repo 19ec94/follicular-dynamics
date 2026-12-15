@@ -34,7 +34,7 @@ This will configure the project in the `build` directory and then compile the ap
 
 After building the project, run the binary:
 ```bash
-./bin/bridge-pde-ode
+.build//bin/bridge-pde-ode
 ```
 For PCOS simulations, run the binary:
 ```bash
