@@ -36,6 +36,14 @@ After building the project, run the binary:
 ```bash
 ./bin/bridge-pde-ode
 ```
+For PCOS simulations, run the binary:
+```bash
+./build/bin/pcos
+```
+For Cow simulations, run the binary:
+```bash
+./build/bin/cow
+```
 
 ## Contact
 
@@ -44,4 +52,8 @@ After building the project, run the binary:
 | Dr. Edilbert Christhuraj | [edilbert.christhuraj@hs-anhalt..de](mailto:edilbert.christhuraj@hs-anhalt.de) |
 | Prof. Alexander Lange | [alexander.lange@hs-anhalt.de](mailto:alexander.lange@hs-anhalt.de) |
 | Dr. Claudio Iuliano | [claudio.iuliano@hs-anhalt..de](mailto:claudio.iuliano@hs-anhalt.de) |
+
+# Acknowledgements
+This work was supported by the European Regional Development Fund (ERDF) and the
+State of Saxony-Anhalt within the program ’Sachsen-Anhalt WISSENSCHAFT – Forschung und Innovation’ under project number ZS/2024/01/183368.
 
