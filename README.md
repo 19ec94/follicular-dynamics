@@ -32,7 +32,7 @@ This will configure the project in the `build` directory and then compile the ap
 
 ## Run the code
 
-After building the project, run the binary:
+After building the project, for bridge-pde-ode simulations,run the binary:
 ```bash
 ./build/bin/bridge-pde-ode
 ```
