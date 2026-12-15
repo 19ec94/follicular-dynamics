@@ -10,7 +10,8 @@ This repository contains the source code for the simulations presented in the ac
 
 ## Overview
 
-This work derives low-dimensional ordinary differential equation (ODE) reductions from physiologically structured population models (PSPMs) using perturbative moment closure. By projecting continuous follicle maturation onto zero- and first-order moments, the resulting models capture recruitment, dominance selection, and atresia while simulating follicle sizes and blood estradiol dynamics across a single follicular wave, validated against bovine data.
+This work derives low-dimensional ordinary differential equation (ODE) reductions from physiologically structured population models (PSPMs) using perturbative moment closure. By projecting continuous follicle maturation onto zero- and first-order moments, the resulting models capture recruitment, dominance selection, and atresia while simulating follicle sizes and blood estradiol dynamics across follicular waves, validated against bovine data.
+
 
 ## Bridge between PDE and ODE Models
 
