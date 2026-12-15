@@ -22,7 +22,7 @@ The source code for this project can be found under:
 src/bridge-ode-pde
 ```
 ```bash
-src/cow
+src/pcos
 ```
 ```bash
 src/cow
